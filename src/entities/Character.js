@@ -1,10 +1,11 @@
 export class Character {
   constructor(name, velocity, maneuverability, power) {
-    this.name = name;
+    this.NAME = name;
     this.VELOCITY = velocity;
     this.MANEUVERABILITY = maneuverability;
     this.POWER = power;
     this.POINTS = 0;
+    this.isAntigravity = false;
   }
 
   addPoint() {
