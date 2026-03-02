@@ -15,12 +15,4 @@ export class Character {
   removePoint() {
     if (this.POINTS > 0) this.POINTS--;
   }
-
-  /* getRollResult(blockType, diceResult) {
-    const attributeValue = this[blockType.toUpperCase()];
-    return {
-      total: diceResult + attributeValue,
-      attributeValue
-    };
-  } */
 }

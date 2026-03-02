@@ -14,7 +14,7 @@ export async function playRaceEngine(character1, character2) {
             console.log(`🌌 ANTIGRAVITY ativado para ${character1.NAME} e ${character2.NAME}!`);
             character1.isAntigravity = true;
             character2.isAntigravity = true;
-            continue; // Pula o resto do round para iniciar efeito no próximo? A especificação diz "dura apenas 1 round inteiro após ser ativada por um bloco específico" e o plano não especificou como o bloco em si afeta a pontuação do round atual. Presumindo que o bloco em si não pontua e ativa o efeito.
+            continue;
         }
 
         if (block === "RETA" || block === "CURVA") {
@@ -84,7 +84,6 @@ export async function playRaceEngine(character1, character2) {
         }
         console.log("-----------------------------");
         
-        // Reset Antigravity after round ends
         character1.isAntigravity = false;
         character2.isAntigravity = false;
     }
